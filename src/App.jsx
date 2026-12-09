@@ -95,7 +95,7 @@ const DESTINATIONS = [
 ========================================================= */
 
 const FACEBOOK_PAGE_URL =
-  "https://www.facebook.com/profile.php?id=61593956825123&rdid=ixx95FXiiUmm6195&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2F1DoWju6Qhk%2F#";
+  "https://web.facebook.com/discover.dapitan.2026?mibextid=wwXIfr&rdid=pBcrLSMJNlvBImdl&share_url=https%3A%2F%2Fweb.facebook.com%2Fshare%2F1E5ydT9oAi%2F%3Fmibextid%3DwwXIfr%26_rdc%3D1%26_rdr#";
 
 const REQUIRED_HASHTAG = "#DapitanChallenge";
 
