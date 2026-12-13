@@ -16,77 +16,75 @@ import {
 ========================================================= */
 
 const DESTINATIONS = [
-  {
+  
+    {
     number: "01",
-    id: "rizal-shrine-visitor-center",
-    title: "Rizal Shrine Visitor Center",
+    id: "balay-hamoy-museum",
+    title: "BALAY HAMOY",
     description:
-      "📍Barangay Talisay, Dapitan City",
-    image: "/Rizal_Shrine.jpg",
+      "This is an ancestral house constructed in 1893 and owned by Don Mariano B. Hamoy, was a frequent hangout spot for Jose Rizal during his stay in Dapitan. The second floor has been transformed into a museum showcasing various artifacts, including the chess set used by Rizal and Hamoy. Visitors are transported back in time as they explore this well-preserved heritage house.",
+    image: "/Balay_Hamoy.jpg",
   },
+    
   {
     number: "02",
-    id: "rizal-casa-cuadrada",
-    title: "Rizal Casa Cuadrada",
-    description:
-      "📍Barangay Talisay, Dapitan City",
-    image: "/Casa_Cuadrada.jpg",
-  },
-  {
-    number: "03",
     id: "casa-residencia-rizal-shrine",
-    title: "Casa Residencia Rizal Shrine",
+    title: "RIZAL SHRINE PARK AND MUSEUM",
     description:
-      "📍Barangay Talisay, Dapitan City",
+      "To Dapitanons, the Rizal Shrine Park and Museum is a hallowed ground. Here in this very place is where our national hero, Dr. Jose P. Rizal, spent his life in exile from 1892 to 1896. It also houses the state of the art museum of Rizal's memorabilia",
     image: "/casa_residencia.jpg",
   },
   {
-    number: "04",
-    id: "dapitan-city-plaza",
-    title: "Dapitan City Plaza",
+    number: "03",
+    id: "Casa-Real",
+    title: "The Site of Casa Real",
     description:
-      "📍Justice Florentino Saguin St. Dapitan City, Zamboanga del Norte.",
-    image: "/Dapitan_City_Plaza.jpg",
+      "The official residence of the Politico-Military of Dapitan during Rizal's exile in Dapitan. Demolished in 1928 to give way for the construction of a dormitory for the medical personnel of the Rizal Memorial Hospital.",
+    image: "/SiteofCasa.jpg",
   },
+  
+  {
+    number: "04",
+    id: "Government-Center",
+    title: "DAPITAN CITY GOVERNMENT CENTER",
+    description:
+      "It houses all offices of the local government. It was inaugurated on March 2, 2012. It is considered as one of the most beautiful city halls in the country in terms of architectural design and location. The construction of the New Government Center is in pursuance to the City's Cultural and Heritage Development Plan and Strategy and at the same time paved the way for the conservation of the Old City Hall into a museum.",
+    image: "/government.jpg",
+  },
+
   {
     number: "05",
-    id: "relief-map",
-    title: "Relief Map",
+    id: "punto-del-desembarco",
+    title: "PUNTO DE DESEMBARCO DE RIZAL",
     description:
-      "📍Justice Florentino Saguin St. Dapitan City, Zamboanga del Norte.",
-    image: "/Relief_Map.jpg",
+      "This is the arrival site where Rizal landed here at seven o'clock in the evening of July 17, 1892 on board the SS Cebu manned by Captain Delgras with three (3) artillery men to begin his life as an exile. They walked along Sta. Cruz Street with only a 'farol de combate' going to the Casa Real, the official residence of the Politico-Military Governor Capt. Ricardo Carnicero.",
+    image: "/Rizal_Gwapo.jpg",
   },
-  {
+{
     number: "06",
-    id: "balay-hamoy-museum",
-    title: "Balay Hamoy Museum",
+    id: "dapitan-city-plaza",
+    title: "DAPITAN CITY PLAZA",
     description:
-      "📍143 M1 Retro Street, Dapitan City.",
-    image: "/Balay_Hamoy.jpg",
+      "It has an area of more or less one hectare was developed and beautified by Dr. Jose Rizal with the assistance of the Spanish politico-military governor of Dapitan, Capt. Ricardo Carnicero. Rizal provided the lighting system around the area placing tree trunks and on each trunk a coconut oil lamp was hung all at the cost of Php 500.00 given to him by an English patient whose eyesight has been restored by Rizal's skilled surgical eye operation. Except for the elevated borders, the city plaza has retained the same original design done by Rizal.",
+    image: "/Dapitan_City_Plaza.jpg",
   },
+  
+ 
   {
     number: "07",
-    id: "punto-del-desembarco",
-    title: "Punto del Desembarco",
+    id: "ST. James the Greater Parish Church",
+    title: "ST. JAMES THE GREATER CHURCH",
     description:
-      "📍Sunset Boulevard, Dapitan City.",
-    image: "/Rizal_Gwapo.jpg",
+      "Built in 1871, the St. James the Greater Church is a lasting heritage and symbol of Christianization of the region and locality. St. James Church and the Catholic Rectory are two edifices that withstood the test of time. It was also the place where Dr. Jose Rizal attended mass every Sunday during his exile.",
+    image: "/ST.JAMES.jpg",
   },
   {
     number: "08",
-    id: "Aniano Adasa Ancestral House",
-    title: "Aniano Adasa Ancestral House",
+    id: "relief-map",
+    title: "RELIEF MAP OF MINDANAO",
     description:
-      "📍Josephine Bracken Street, Dapitan City.",
-    image: "/Aniano.jpg",
-  },
-  {
-    number: "09",
-    id: "ST. James the Greater Parish Church",
-    title: "ST. James the Greater Parish Church",
-    description:
-      "📍Justice Florentino Saguin St. Dapitan City, Zamboanga del Norte.",
-    image: "/ST.JAMES.jpg",
+      "The jewel of the City Plaza, this map was made by Dr. Jose P. Rizal and his friend and former teacher Rev. Fr. Francisco de Paula Sanchez, S.J., and is located right in front of the St. James Church. It is intended as a motivating device in teaching geography and history to Dapitanons and at the same time contributed to Rizal's beautification efforts to the town plaza.",
+    image: "/Relief_Map.jpg",
   },
 ];
 
@@ -239,76 +237,44 @@ function App() {
   };
 
   /* =======================================================
-     WARNING
-  ======================================================= */
+   WARNING SCREEN
+======================================================= */
 
-  if (screen === "warning") {
-    return (
-      <main className="app">
-        <section className="warning-screen">
+if (screen === "warning") {
+  return (
+    <main className="app">
+      <section className="warning-screen">
 
-          <div className="brand">
-            Discover
-            <span>Dapitan</span>
-          </div>
+        {/* FULLSCREEN WALLPAPER */}
+        <img
+          src="/Wallscreen.png"
+          alt="Discover Dapitan"
+          className="wallpaper"
+        />
 
-          <div className="warning-icon">
-            !
-          </div>
+        {/* DARK OVERLAY FOR READABILITY */}
+        <div className="wallpaper-overlay"></div>
 
-          <p className="section-label">
-            BEFORE YOU PROCEED
-          </p>
-
-          <h1>
-            Are You Ready
-            <br />
-            for the Challenge?
-          </h1>
-
-          <p className="intro-text">
-            Discover Dapitan City experience.
-            Before proceeding, please read the
-            challenge mechanics.
-          </p>
-
-          <div className="warning-message">
-
-            <strong>
-              ⚠ Important Notice
-            </strong>
-
-            <p>
-              This experience contains interactive
-              activities, photo proof requirements,
-              Facebook verification, and survey
-              questions.
-            </p>
-
-          </div>
+        {/* BUTTONS ON TOP OF WALLPAPER */}
+        <div className="hero-content">
 
           <button
             type="button"
             className="primary-button"
-            onClick={
-              continueToExperience
-            }
+            onClick={continueToExperience}
           >
-            YES, PROCEED
+            Discover Dapitan
           </button>
 
           <button
             type="button"
             className="secondary-button"
-            onClick={() =>
-              setScreen("exit")
-            }
+            onClick={() => setScreen("exit")}
           >
             NO, EXIT
           </button>
 
           <div className="live-status">
-
             <span
               className={
                 isOnline
@@ -320,14 +286,14 @@ function App() {
             {isOnline
               ? "Online experience available"
               : "Offline mode available"}
-
           </div>
 
-        </section>
-      </main>
-    );
-  }
+        </div>
 
+      </section>
+    </main>
+  );
+}
   /* =======================================================
      EXIT
   ======================================================= */
@@ -346,8 +312,7 @@ function App() {
           </h1>
 
           <p>
-            You have chosen not to continue
-            with the tourism challenge.
+            You have chosen to leave the Discover Dapitan experience.
           </p>
 
           <button
@@ -379,176 +344,7 @@ function App() {
     );
   }
 
-  /* =======================================================
-     MECHANICS
-  ======================================================= */
-
-  if (screen === "mechanics") {
-    return (
-      <main className="app">
-
-        <section className="mechanics-screen">
-
-          <p className="section-label">
-            CHALLENGE MECHANICS
-          </p>
-
-          <h1>
-            Discover
-            <br />
-            Dapitan
-          </h1>
-
-          <p className="intro-text">
-            Choose one destination, complete
-            the selfie challenge, publish your
-            proof on Facebook, then submit the
-            required screenshot before taking
-            the survey.
-          </p>
-
-          <div className="mechanic-list">
-
-            <div className="mechanic">
-
-              <span>
-                01
-              </span>
-
-              <div>
-
-                <strong>
-                  Choose
-                </strong>
-
-                <p>
-                  Select exactly one tourist
-                  destination from the available
-                  locations.
-                </p>
-
-              </div>
-
-            </div>
-
-            <div className="mechanic">
-
-              <span>
-                02
-              </span>
-
-              <div>
-
-                <strong>
-                  Take 1 Selfie
-                </strong>
-
-                <p>
-                  Take one clear selfie at your
-                  chosen destination showing your
-                  face and the tourist attraction
-                  or recognizable background.
-                </p>
-
-              </div>
-
-            </div>
-
-            <div className="mechanic">
-
-              <span>
-                03
-              </span>
-
-              <div>
-
-                <strong>
-                  Post Your Proof
-                </strong>
-
-                <p>
-                  Follow the Facebook challenge
-                  instructions and make sure the
-                  required hashtag is visible.
-                </p>
-
-              </div>
-
-            </div>
-
-            <div className="mechanic">
-
-              <span>
-                04
-              </span>
-
-              <div>
-
-                <strong>
-                  Submit Screenshot
-                </strong>
-
-                <p>
-                  Upload a screenshot showing
-                  your Facebook proof and required
-                  hashtag.
-                </p>
-
-              </div>
-
-            </div>
-
-            <div className="mechanic">
-
-              
-
-            </div>
-
-          </div>
-
-          <div className="mode-preview">
-
-            <span
-              className={
-                isOnline
-                  ? "status-dot online"
-                  : "status-dot"
-              }
-            />
-
-            <div>
-
-              <strong>
-                {isOnline
-                  ? "ONLINE MODE"
-                  : "OFFLINE MODE"}
-              </strong>
-
-              <p>
-                {isOnline
-                  ? "Interactive challenge and Facebook proof enabled."
-                  : "Challenge information remains available offline. Facebook requires internet access."}
-              </p>
-
-            </div>
-
-          </div>
-
-          <button
-            type="button"
-            className="primary-button"
-            onClick={
-              startExperience
-            }
-          >
-            START CHALLENGE →
-          </button>
-
-        </section>
-
-      </main>
-    );
-  }
+  
 
   /* =======================================================
      EXPERIENCE
@@ -608,6 +404,10 @@ function ExperiencePage({
   const [selectedDestination, setSelectedDestination] =
     useState(null);
 
+  // Opens the selected destination's information modal.
+  const [showDestinationModal, setShowDestinationModal] =
+    useState(false);
+
   const [showChallenge, setShowChallenge] =
     useState(false);
 
@@ -631,50 +431,14 @@ function ExperiencePage({
 
   /* =======================================================
      SELECT DESTINATION
+     Selecting a destination opens its information modal.
+     No selfie challenge is started from this interaction.
   ======================================================= */
 
-  const handleDestinationSelect =
-    (destination) => {
-
-      const isSameDestination =
-        selectedDestination?.id ===
-        destination.id;
-
-      if (isSameDestination) {
-
-        setTimeout(() => {
-
-          selectedDestinationRef.current
-            ?.scrollIntoView({
-              behavior: "smooth",
-              block: "center",
-            });
-
-        }, 100);
-
-        return;
-      }
-
-      setSelectedDestination(
-        destination
-      );
-
-      setShowChallenge(false);
-      setSelfies([]);
-      setFacebookProof(null);
-      setChallengeComplete(false);
-      setShowSurvey(false);
-
-      setTimeout(() => {
-
-        selectedDestinationRef.current
-          ?.scrollIntoView({
-            behavior: "smooth",
-            block: "center",
-          });
-
-      }, 180);
-    };
+  const handleDestinationSelect = (destination) => {
+    setSelectedDestination(destination);
+    setShowDestinationModal(true);
+  };
 
   /* =======================================================
      START SELFIE CHALLENGE
@@ -829,92 +593,85 @@ function ExperiencePage({
         </section>
       )}
 
-      {/* =================================================
-          VIDEO PRESENTATION
-      ================================================= */}
+     
+{/* =================================================
+    VIDEO PRESENTATION
+================================================= */}
 
-      {mode === "online" && (
-        <section className="video-presentation-section">
+{mode === "online" && (
+  <section className="video-presentation-section">
 
-          <div className="video-presentation-content">
+    <div className="video-presentation-content">
 
-            <p className="section-label">
-              DISCOVER DAPITAN
-            </p>
+      <div className="video-presentation-player">
 
-            <h2>
-              A CITY OF HERITAGE
-            </h2>
+        <video
+          controls
+          playsInline
+          preload="metadata"
+          poster="/Dapitan_City_Plaza.jpg"
+        >
+          <source
+            src="/DiscoverDapitan_Video.mp4"
+            type="video/mp4"
+          />
 
-            <p className="video-presentation-description">
-              Explore the rich
-              heritage, and Diverse culture of Dapitan City.
-              Take a walk down memory lane and uncover the colorful history of our national hero, Dr. Jose Rizal and his works
-            </p>
+          Your browser does not support the video tag.
 
-            <div className="video-presentation-player">
+        </video>
 
-              <video
-                controls
-                playsInline
-                preload="metadata"
-                poster="/Dapitan_City_Plaza.jpg"
-              >
-                <source
-                  src="/DiscoverDapitan_Video.mp4"
-                  type="video/mp4"
-                />
+      </div>
 
-                Your browser does not support
-                the video tag.
+    </div>
 
-              </video>
+  </section>
+)}
 
-            </div>
-          </div>
-
-        </section>
-      )}
 {/* =================================================
     ABOUT DAPITAN CITY
 ================================================= */}
 
 <section className="content-section about-dapitan-section">
 
-  <p className="section-label">
-    📌ABOUT DAPITAN CITY
-  </p>
+  <div className="about-dapitan-content">
 
-  <h2>
-    The Shrine City
-    <br />
-    of the Philippines
-  </h2>
+    <p className="section-label">
+      ABOUT DAPITAN CITY
+    </p>
 
-  <p className="large-text">
-    Dapitan City, officially the City of Dapitan
-    (Cebuano: Dakbayan/Bagbenwa sa Dapitan;
-    Filipino: Lungsod ng Dapitan), is a component
-    city in the province of Zamboanga del Norte,
-    Philippines.
-  </p>
+    <h2>
+      The Shrine City
+      <br />
+      of the Philippines
+    </h2>
 
-  <p>
-    Dapitan is historically significant as the place
-    where José Rizal, the Philippines' national hero,
-    was exiled by the Spanish colonial authorities.
-    During his exile, Rizal lived and worked in Dapitan,
-    leaving an important legacy that remains part of
-    the city's cultural and historical identity.
-  </p>
+    <p className="large-text">
+      Dapitan City, officially the City of Dapitan
+      (Cebuano: Dakbayan/Bagbenwa sa Dapitan;
+      Filipino: Lungsod ng Dapitan), is a component
+      city in the province of Zamboanga del Norte,
+      Philippines.
+    </p>
 
-  <p>
-    Because of its deep connection to Rizal and its
-    preserved historical heritage, Dapitan is widely
-    known as the "Shrine City of the Philippines."
-  </p>
+    <p>
+      Dapitan is historically significant as the place
+      where José Rizal, the Philippines' national hero,
+      was exiled by the Spanish colonial authorities.
+      During his exile, Rizal lived and worked in Dapitan,
+      leaving an important legacy that remains part of
+      the city's cultural and historical identity.
+    </p>
+
+    <p>
+      Because of its deep connection to Rizal and its
+      preserved historical heritage, Dapitan is widely
+      known as the "Shrine City of the Philippines."
+    </p>
+
+  </div>
 
 </section>
+
       {/* =================================================
           DESTINATION SELECTION
       ================================================= */}
@@ -926,11 +683,18 @@ function ExperiencePage({
 
         <CassavaShowcase />
 
+    
         <div className="cassava-destination-intro">
-          <p className="section-label">DISCOVER DAPITAN · EXPLORE THE CITY</p>
-          <h2>Discover the Taste of Dapitan<br />with Locally Made Cassava Chips</h2>
-          <p className="large-text">A Crunch of Local Pride. Select exactly one destination below.</p>
-        </div>
+
+  <h2>A CITY OF HERITAGE</h2>
+
+  <p className="video-presentation-description">
+    Explore the rich heritage and diverse culture of Dapitan City.
+    Take a walk down memory lane and uncover the colorful history
+    of our national hero Dr. Jose Rizal and his works.
+  </p>
+
+</div>
 
         <DestinationSelector
           selectedDestination={
@@ -953,118 +717,23 @@ function ExperiencePage({
             </strong>
 
             <span>
-              Click or tap one destination above
-              to begin.
+              Select a destination to explore its story.
             </span>
 
           </div>
         )}
 
-        {/* =================================================
-            SELECTED DESTINATION
-        ================================================= */}
+       
+{/* =================================================
+    SELECTED DESTINATION
+================================================= */}
 
-        {selectedDestination &&
-          !showChallenge && (
-            <div
-              className="selected-destination-box"
-              ref={
-                selectedDestinationRef
-              }
-            >
-
-              <div className="selected-check">
-                ✓
-              </div>
-
-              <p className="section-label">
-                DESTINATION SELECTED
-              </p>
-
-              <h3>
-                {
-                  selectedDestination.title
-                }
-              </h3>
-
-              <p>
-                Your challenge will be completed
-                at this destination. You must
-                submit one clear selfie showing
-                your face and the selected tourist
-                attraction or recognizable
-                background.
-              </p>
-
-              <div className="selection-meta">
-
-                <span>
-                  DESTINATION{" "}
-                  {
-                    selectedDestination.number
-                  }
-                </span>
-
-                <span>
-                  1 SELFIE REQUIRED
-                </span>
-
-              </div>
-
-              <button
-                type="button"
-                className="primary-button"
-                onClick={
-                  handleStartChallenge
-                }
-              >
-                CONTINUE TO SELFIE
-                CHALLENGE →
-              </button>
-
-            </div>
-          )}
-
-        {/* =================================================
-            CHALLENGE
-        ================================================= */}
-
-        {showChallenge &&
-          selectedDestination && (
-            <div
-              ref={challengeRef}
-            >
-
-              <ChallengeFlow
-                destination={
-                  selectedDestination
-                }
-                selfies={selfies}
-                setSelfies={
-                  setSelfies
-                }
-                facebookProof={
-                  facebookProof
-                }
-                setFacebookProof={
-                  setFacebookProof
-                }
-                challengeComplete={
-                  challengeComplete
-                }
-                setChallengeComplete={
-                  setChallengeComplete
-                }
-                onChangeDestination={
-                  handleChangeDestination
-                }
-                canUseFacebook={
-                  mode === "online"
-                }
-              />
-
-            </div>
-          )}
+{selectedDestination && showDestinationModal && (
+  <DestinationDetailModal
+    destination={selectedDestination}
+    onClose={() => setShowDestinationModal(false)}
+  />
+)}
 
         {/* =================================================
             SURVEY CTA
@@ -1219,7 +888,7 @@ function CassavaShowcase() {
           <span className="cassava-feature-title">A little taste of <em>Dapitan.</em></span>
           <span className="cassava-feature-copy">Simple ingredients. Thoughtful preparation. A delicious local favorite worth discovering.</span>
           <span className="cassava-feature-action">EXPLORE HOW IT'S MADE <span aria-hidden="true">↗</span></span>
-          <span className="cassava-feature-footnote">INTERACTIVE EXPERIENCE · CLICK TO DISCOVER</span>
+          <span className="cassava-feature-footnote"> SHOW EXPERIENCE · CLICK TO DISCOVER</span>
         </div>
       </button>
 
@@ -2108,6 +1777,191 @@ function AnalyticsDashboard({
 }
 
 /* =========================================================
+   DESTINATION INFORMATION MODAL
+   Opens when a destination card is selected.
+   This is informational only; it does not start a challenge.
+========================================================= */
+
+function DestinationDetailModal({ destination, onClose }) {
+  const closeButtonRef = useRef(null);
+
+  useEffect(() => {
+    if (!destination) return undefined;
+
+    const previousOverflow = document.body.style.overflow;
+    document.body.style.overflow = "hidden";
+    closeButtonRef.current?.focus();
+
+    const handleKeyDown = (event) => {
+      if (event.key === "Escape") onClose();
+    };
+
+    window.addEventListener("keydown", handleKeyDown);
+
+    return () => {
+      document.body.style.overflow = previousOverflow;
+      window.removeEventListener("keydown", handleKeyDown);
+    };
+  }, [destination, onClose]);
+
+  if (!destination) return null;
+
+  return (
+    <>
+      <style>{`
+        .destination-detail-backdrop {
+          position: fixed; inset: 0; z-index: 3000;
+          display: flex; align-items: center; justify-content: center;
+          padding: 24px; background: rgba(18, 15, 12, .78);
+          backdrop-filter: blur(8px); overflow-y: auto;
+        }
+        .destination-detail-modal {
+          width: min(100%, 1080px); max-height: min(86vh, 780px);
+          display: flex; flex-direction: column; overflow: hidden;
+          color: #211d17; background: #f7f3e9;
+          border: 1px solid rgba(184, 151, 90, .55);
+          border-radius: 18px; box-shadow: 0 28px 90px rgba(0,0,0,.38);
+          animation: destinationModalIn .22s ease-out;
+        }
+        @keyframes destinationModalIn {
+          from { opacity: 0; transform: translateY(12px) scale(.985); }
+          to { opacity: 1; transform: translateY(0) scale(1); }
+        }
+        .destination-detail-header, .destination-detail-footer {
+          min-height: 58px; display: flex; align-items: center;
+          justify-content: space-between; gap: 16px; padding: 12px 24px;
+        }
+        .destination-detail-header { border-bottom: 1px solid #e3dccd; }
+        .destination-detail-brand { font-family: Georgia, serif; font-size: 13px; letter-spacing: .04em; }
+        .destination-detail-kicker, .destination-detail-footer {
+          color: #9a7b46; font-size: 9px; font-weight: 800; letter-spacing: .2em;
+        }
+        .destination-detail-close {
+          width: 38px; height: 38px; flex: 0 0 38px; border: 1px solid #d8cfbd;
+          border-radius: 50%; background: transparent; color: #211d17;
+          font-size: 25px; line-height: 1; cursor: pointer;
+        }
+        .destination-detail-body {
+          min-height: 0; display: grid; grid-template-columns: 1fr 1fr; overflow: auto;
+        }
+        .destination-detail-image-wrap { position: relative; min-height: 420px; background: #ddd3c1; overflow: hidden; }
+        .destination-detail-image { width: 100%; height: 100%; min-height: 420px; display: block; object-fit: cover; }
+        .destination-detail-image-wrap::after { content: ""; position: absolute; inset: 45% 0 0; background: linear-gradient(transparent, rgba(0,0,0,.55)); pointer-events: none; }
+        .destination-detail-image-number {
+          position: absolute; top: 24px; right: 26px; z-index: 1;
+          color: rgba(255,255,255,.94); font-family: "Roboto Mono", monospace;
+          font-size: clamp(56px, 9vw, 104px); font-weight: 300; line-height: 1;
+        }
+        .destination-detail-image-caption {
+          position: absolute; bottom: 22px; left: 24px; z-index: 1;
+          color: #fff; font-size: 9px; font-weight: 800; letter-spacing: .16em;
+        }
+        .destination-detail-copy { display: flex; flex-direction: column; justify-content: center; padding: clamp(26px, 4vw, 54px); }
+        .destination-detail-eyebrow { margin: 0 0 18px; color: #a27e43; font-size: 10px; font-weight: 800; letter-spacing: .2em; font-family: "Roboto Mono", monospace; }
+        .destination-detail-copy h2 { margin: 0 0 22px; font-family: Georgia, serif; font-size: clamp(30px, 4vw, 48px); font-weight: 500; line-height: 1.06; }
+        .destination-detail-description { margin: 0; color: #6e675e; font-size: 14px; line-height: 1.85; }
+        .destination-detail-note { display: flex; align-items: flex-start; gap: 12px; margin: 28px 0; padding: 16px; background: #eee7d9; color: #6d6253; font-size: 12px; line-height: 1.6; }
+        .destination-detail-note-mark { color: #a78345; font-size: 18px; }
+        .destination-detail-done { display: flex; align-items: center; justify-content: space-between; gap: 16px; width: 100%; min-height: 52px; padding: 0 18px; border: 0; background: #211d17; color: #f7f3e9; font-size: 10px; font-weight: 800; letter-spacing: .12em; cursor: pointer; }
+        .destination-detail-done:hover { background: #9a793f; }
+        .destination-detail-footer { border-top: 1px solid #e3dccd; }
+        @media (max-width: 700px) {
+          .destination-detail-backdrop { align-items: flex-end; padding: 10px; }
+          .destination-detail-modal { width: 100%; max-height: 92dvh; border-radius: 15px; }
+          .destination-detail-header { min-height: 52px; padding: 8px 14px; }
+          .destination-detail-kicker { display: none; }
+          .destination-detail-body { grid-template-columns: 1fr; }
+          .destination-detail-image-wrap, .destination-detail-image { min-height: 220px; height: 30vh; max-height: 300px; }
+          .destination-detail-image-number { top: 14px; right: 18px; font-size: 64px; }
+          .destination-detail-image-caption { left: 16px; bottom: 14px; font-size: 8px; }
+          .destination-detail-copy { padding: 24px 20px 20px; }
+          .destination-detail-eyebrow { margin-bottom: 10px; }
+          .destination-detail-copy h2 { margin-bottom: 14px; font-size: 32px; }
+          .destination-detail-description { font-size: 13px; line-height: 1.7; }
+          .destination-detail-note { margin: 18px 0; padding: 12px; }
+          .destination-detail-footer { min-height: 42px; padding: 8px 14px; font-size: 8px; }
+        }
+        @media (prefers-reduced-motion: reduce) {
+          .destination-detail-modal { animation: none; }
+        }
+      `}</style>
+      <div
+      className="destination-detail-backdrop"
+      onMouseDown={(event) => {
+        if (event.target === event.currentTarget) onClose();
+      }}
+    >
+      <section
+        className="destination-detail-modal"
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="destination-detail-title"
+      >
+        <header className="destination-detail-header">
+          <span className="destination-detail-brand">DISCOVER <strong>DAPITAN</strong></span>
+          <span className="destination-detail-kicker">A PLACE WORTH DISCOVERING</span>
+          <button
+            ref={closeButtonRef}
+            type="button"
+            className="destination-detail-close"
+            onClick={onClose}
+            aria-label="Close destination information"
+          >
+            ×
+          </button>
+        </header>
+
+        <div className="destination-detail-body">
+          <div className="destination-detail-image-wrap">
+            <img
+              className="destination-detail-image"
+              src={destination.image}
+              alt={destination.title}
+              onError={(event) => {
+                event.currentTarget.style.visibility = "hidden";
+              }}
+            />
+            <span className="destination-detail-image-number">
+              {destination.number}
+            </span>
+            <span className="destination-detail-image-caption">
+              DISCOVER DAPITAN · ZAMBOANGA DEL NORTE
+            </span>
+          </div>
+
+          <div className="destination-detail-copy">
+            <p className="destination-detail-eyebrow">
+              DESTINATION {destination.number}
+            </p>
+            <h2 id="destination-detail-title">{destination.title}</h2>
+            <p className="destination-detail-description">
+              {destination.description}
+            </p>
+            <div className="destination-detail-note">
+              <span className="destination-detail-note-mark">✳</span>
+              <span>Explore the place, learn its story, and discover a part of Dapitan's heritage.</span>
+            </div>
+            <button
+              type="button"
+              className="destination-detail-done"
+              onClick={onClose}
+            >
+              CONTINUE EXPLORING <span aria-hidden="true">→</span>
+            </button>
+          </div>
+        </div>
+
+        <footer className="destination-detail-footer">
+          <span>DESTINATION {destination.number}</span>
+          <span>ROOTED IN LOCAL HERITAGE</span>
+        </footer>
+      </section>
+      </div>
+    </>
+  );
+}
+
+/* =========================================================
    DESTINATION SELECTOR
 ========================================================= */
 
@@ -2216,8 +2070,8 @@ function DestinationSelector({
                 <span className="choose-destination">
 
                   {selected
-                    ? "DESTINATION SELECTED ✓"
-                    : "CHOOSE THIS DESTINATION →"}
+                    ? "VIEWING DESTINATION ✓"
+                    : "DISCOVER THIS PLACE →"}
 
                 </span>
 
